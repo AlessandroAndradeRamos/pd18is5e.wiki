@@ -8,7 +8,7 @@ Crear un software previo al 5 de diciembre de 2018, que ayude a facilitar el acc
 * Un manual de usuario
 ### MARCO EN EL QUE SE DA EL PROYECTO
 El personal de la biblioteca de Ciencias Sociales de la Universidad de Colima ha llegado a una importante realización, los alumnos y maestros visitan la biblioteca un promedio de 2 veces por semestre, lo que ha llevado al personal a un estado de preocupación por ofrecer mejores servicios de información, despertando una necesidad de convertirse en facilitadores de contenidos novedosos y actualizados para usuarios nativos digitales.
-Para el proyecto integrador fue que se identificó esta necesidad, por lo que se decidió solucionarlo proporcionando una plataforma que facilite el acceso a información relevante, oportuna y de calidad, involucrando a los estudiantes acercándolos a las bibliotecas y ofreciendo un nuevo propósito para las bibliotecas en la era del internet.
+Para el proyecto integrador fue que se identificó esta necesidad, por lo que se decidió solucionarlo proporcionando una plataforma que facilite el acceso a información relevante, oportuna y de calidad, involucrando a los estudiantes acercándolos a las bibliotecas y ofreciendo un nuevo propósito para las éstas en la era del internet.
 ### IMPACTOS PREVISTOS DEL PROYECTO
 * **Sociales**
 Se cambiará la forma tradicional en la que se solían hacer uso de las bibliotecas, dando un re-enfoque a su propósito, econtrando un renovado uso con ayuda de la world wide web.
